@@ -1,1 +1,7 @@
 print("Hello World")
+first_name=str(input("enter your first name :"))
+last_name=str(input("entr your last name :"))
+age=int(input("enter your age :"))
+print("your first name is :",first_name)
+print("your last name :",last_name)
+print("your age is :",age)
